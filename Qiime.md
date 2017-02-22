@@ -4,4 +4,4 @@
 
 **Second** Once you have downloaded the OSX Virtualbox client then find the download location. This depends on how you have your browser configured. Double click the resulting .DMG file and once that is open then double click the .pkg icon which should launch the installer. In my case the process got stuck trying to verify the .DMG image which is evidently a known problem with slightly older versions of OSX. For newer Macs this should not be the case although I can't be sure. 
 
-**Third** Download the [Qiime 2 Virtualbox Virtual Machine](https://docs.qiime2.org/2017.2/install/virtual/virtualbox/). It might take a while since it's roughly 3 GB compressed. 
+**Third** Download the [Qiime 2 Virtualbox Virtual Machine](https://docs.qiime2.org/2017.2/install/virtual/virtualbox/). It might take a while since it's roughly 3 GB compressed. Once downloaded you can then follow the instructions [here](https://docs.qiime2.org/2017.2/install/virtual/virtualbox/) starting with Step 4. It's better just to point to these detailed instructions than it is to try to reproduce them here. 
