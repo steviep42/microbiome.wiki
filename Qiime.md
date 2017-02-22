@@ -10,3 +10,11 @@
 
 **Fifth** Well I had some trouble getting the shared folder set up. See what you want to do is have a folder on your Mac that the Qiime2 virtualbox instance can also see. Strictly speaking this is optional since you can download all the files you need directly from the Qiime2 instance but if you ever wanted to move data back and forth between the virtual instance and your Mac then you need to setup the sharing. This [web page](http://askubuntu.com/questions/456400/why-cant-i-access-a-shared-folder-from-within-my-virtualbox-machine) provided some specific guidance. Basically do this:
 
+* Start your VM
+* (From the Virtualbox menu go to Devices > Insert Guest Additions CD image...
+* This should provoke a dialogue that asks you if you want to install the extensions. Say yes
+* You will be prompted for the qiime2 password
+* The extensions will be installed
+* If you have setup shared folders previously then they will appear
+* If not then go to the Virtualbox menu > Machine Settings > Shared Folders
+
