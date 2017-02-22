@@ -1,3 +1,3 @@
 Welcome to the Microbiome Wiki
 
-This Wiki provides information on the various analysis activities in the Hertzberg lab as it relates to Microbiome analysis. There will be information relating to things like using Qiime on the Apple computers as well as on Amazon Web Services. Other topics may emerge over time of course. Check the sidebar to this Wiki for a list of topics of interest in support of this effort. 
+This Wiki provides information on the various analysis activities in the Hertzberg lab as it relates to Microbiome analysis. There will be information relating to things like using Qiime on the Apple computers as well as on Amazon Web Services. The Qiime developers suggest using VirtualBox to try out Qiime and to grow accustomed to it. This Wiki has a section on doing just that. Check the sidebar.
