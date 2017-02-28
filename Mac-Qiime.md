@@ -8,8 +8,7 @@ The steps are as follows:
 
 + Install bioConductor (and R if you haven't already)
 
-+ [These instructions](https://docs.qiime2.org/2.0.5/install/) from the Qiime 2 site discuss how to pull down the correct Qiime 2 and Python 2.7 environment 
-
++ NOTE it isn't clear that this step is still required given that one can download a self-contained qiime2 environment as indicated below. [These instructions](https://docs.qiime2.org/2.0.5/install/) from the Qiime 2 site discuss how to pull down the correct Qiime 2 and Python 2.7 environment. 
 + After installing minconda2 then from a terminal line do "conda update conda"
 
 + Then do: conda create -n qiime2-2017.2 --file https://data.qiime2.org/distro/core/qiime2-2017.2-conda-osx-64.txt
