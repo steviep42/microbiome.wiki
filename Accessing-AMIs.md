@@ -4,7 +4,7 @@ As part of this project it will be essential to login to a running Amazon Machin
 
 ## Get familiar with UNIX
 
-All the Amazon machine instances used in this example are running the Linux/Ubuntu operating system so some knowledge of the command line will be necessary. The Apple Computers that have been purchased for the project also have a native installation of UNIX though it's not Ubuntu. That's okay. It's close enough. If you need an refresher on UNIX command line stuff then check out [this page](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) which has links to some nice summaries. Generally Amazon machine instances have addressed of the form: **c2-34-207-90-172.compute-1.amazonaws.com** For this project the userid will almost always be **ubuntu**. 
+All the Amazon machine instances used in this example are running the Linux/Ubuntu operating system so some knowledge of the command line will be necessary. The Apple Computers that have been purchased for the project also have a native installation of UNIX though it's not Ubuntu. That's okay. It's close enough. If you need a refresher on UNIX command line stuff then check out [this page](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) which has links to some nice summaries. Generally Amazon machine instances have addressed of the form: **c2-34-207-90-172.compute-1.amazonaws.com** For this project the userid will almost always be **ubuntu**. 
 
 ## Getting the right key
 
