@@ -35,3 +35,7 @@ To login will also require a "key" which you will be given by whomever setup the
      $ 
 
 Okay so this procedure gets you in to the Amazon instance where you can run things like Qiime, R, etc. Note that the address of the instance might change so you will have to replace the address with whatever the new address is but you will be given this information. 
+
+## Copying files to the instance
+
+There are a couple of ways to do this: 1) Using the command line which I will cover in detail here and 2) Using a GUI called [CyberDuck](https://cyberduck.io/?l=en) which can be downloaded and configured to use with any remote UNIX host. This might be useful if you aren't so familiar with the command line although you probably need to become familiar with it since Qiime is essentially a command line tool. 
