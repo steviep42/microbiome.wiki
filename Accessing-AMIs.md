@@ -59,6 +59,6 @@ Once you start it up use the Cyberduck menus and go to **File -> New Browser -> 
 
 [[https://github.com/steviep42/microbiome/blob/master/images/cyber_duck.png]]
 
-Hit the Connect button and you will see a window like that below which shows you the directory structure associated with the /home/ubuntu folder on the remote instance. You may now drag files and folders onto this window to do the transfer. Note that this isn't necessarily faster or slower than using the command line but it might be more convenient. 
+Hit the **Connect** button and you will see a window like that below which shows you the directory structure associated with the /home/ubuntu folder on the remote instance. You may now drag files and folders onto this window to do the transfer. Note that this isn't necessarily faster or slower than using the command line but it might be more convenient. 
 
 [[https://github.com/steviep42/microbiome/blob/master/images/cyber_duck_2.png]]
