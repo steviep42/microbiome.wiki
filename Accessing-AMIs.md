@@ -13,7 +13,7 @@ To login will also require a "key" which you will be given by whomever setup the
      $ cp ~/hertz.cer ~/.ssh
      $ chmod 400 ~/.ssh/hertz.cer
 
-     # Next ssh into the Amazon server:
+     # Next ssh into the Amazon server. As mentioned previously this address might change over time
 
      $ ssh -i ~/.ssh/hertz.cer ubuntu@ec2-34-207-90-172.compute-1.amazonaws.com
 
@@ -33,4 +33,4 @@ To login will also require a "key" which you will be given by whomever setup the
      ubuntu@ip-172-31-51-225:~$ pwd
      $ 
 
-Okay
+Okay so this procedure gets you in to the Amazon instance where you can run things like Qiime, R, etc. Note that the address of the instance might change so you will have to replace the address with whatever the new address is but you will be given this information. 
