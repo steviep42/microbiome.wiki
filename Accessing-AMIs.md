@@ -51,3 +51,6 @@ Here let's assume we have a folder called "MYSEQFILES" contained within your hom
 
 This sends up all the files one by one to the Amazon instance. Depending on the size of the files it could take several minutes. You should probably do this on campus instead of using your own network at home as NGS files are pretty big. 
 
+### Using CyberDuck
+
+CyberDuck is a free application that let's you use a GUI (Graphical User Interface) to drag and drop files up to an Amazon Machine Instance or, more generally, any remote server that understands the SSH protocol. First [download it](https://cyberduck.io/?l=en) and then start it up. We are using Apples for this project so make sure you get the image for Apple.  
