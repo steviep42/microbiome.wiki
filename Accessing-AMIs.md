@@ -53,6 +53,9 @@ This sends up all the files one by one to the Amazon instance. Depending on the 
 
 ### Using CyberDuck
 
-CyberDuck is a free application that let's you use a GUI (Graphical User Interface) to drag and drop files up to an Amazon Machine Instance or, more generally, any remote server that understands the SSH protocol. First [download it](https://cyberduck.io/?l=en) and then start it up. We are using Apples for this project so make sure you get the image for Apple.  Once you start it up use the Cyberduck menus and go to **File -> New Browser -> Open Connection**. You will be prompted to enter the login information as follows. 
+CyberDuck is a free application that let's you use a GUI (Graphical User Interface) to drag and drop files up to an Amazon Machine Instance or, more generally, any remote server that understands the SSH protocol. First [download it](https://cyberduck.io/?l=en) and then start it up. We are using Apples for this project so make sure you get the image for Apple.  
+
+Once you start it up use the Cyberduck menus and go to **File -> New Browser -> Open Connection**. You will be prompted to enter the login information as follows. Make sure you use the drop down menu to select **SFTP / SSH**
 
 [[https://github.com/steviep42/microbiome/blob/master/images/cyber_duck.png]]
+
