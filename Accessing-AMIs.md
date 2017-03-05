@@ -39,3 +39,15 @@ Okay so this procedure gets you in to the Amazon instance where you can run thin
 ## Copying files to the instance
 
 There are a couple of ways to do this: 1) Using the command line which I will cover in detail here and 2) Using a GUI called [CyberDuck](https://cyberduck.io/?l=en) which can be downloaded and configured to use with any remote UNIX host. This might be useful if you aren't so familiar with the command line although you probably need to become familiar with it since Qiime is essentially a command line tool. 
+
+### Using the Command Line:
+
+Here let's assume we have a folder called "MYSEQFILES" contained within your home folder on your Apple computer. You want to transfer this up to the Amazon instance for use with the dada2 package in R. Fire up the Terminal application on your Mac and do something like the following. We'll use the same instance name from above.
+
+    # Make sure you are in your home folder
+
+    $ cd ~
+    $ scp -ri ~/.ssh/hertz.cer -r ~/MYSEQFILES ubuntu@ec2-34-207-90-172.compute-1.amazonaws.com:/home/ubuntu
+
+This sends up all the files one by one to the Amazon instance. Depending on the size of the files it could take several minutes. You should probably do this on campus instead of using your own network at home as NGS files are pretty big. 
+
