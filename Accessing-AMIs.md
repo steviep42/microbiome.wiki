@@ -2,7 +2,35 @@
 
 As part of this project it will be essential to login to a running Amazon Machine Instance that contains the Qiime, Mothur, and/or dada2 software. Amazon instances are launched and used for a period of time after which they are usually "put to sleep" to save money. When they are rebooted they come up with a different IP address / DNS identifier so it is important to keep this in mind. Another page on this Wiki will discuss how to actually log in to the Amazon console and initiate, stop, or terminate instances. This page is more about logging in to one.
 
-All the Amazon machine instances used in this example are running the Linux/Ubuntu operating system so some knowledge of the command line will be necessary. If you need an refresher on UNIX command line stuff then check out [this page](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) which has links to some nice summaries. 
+## Get familiar with UNIX
 
-Generally Amazon machine instances have addressed of the form: **c2-34-207-90-172.compute-1.amazonaws.com**
-For this project the userid will almost always be **ubuntu**. To login will also require a "key" which you will be given by whomever setup the instance. For the project we will try to keep the number of keys manageable. 
+All the Amazon machine instances used in this example are running the Linux/Ubuntu operating system so some knowledge of the command line will be necessary. The Apple Computers that have been purchased for the project also have a native installation of UNIX though it's not Ubuntu. That's okay. It's close enough. If you need an refresher on UNIX command line stuff then check out [this page](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) which has links to some nice summaries. Generally Amazon machine instances have addressed of the form: **c2-34-207-90-172.compute-1.amazonaws.com** For this project the userid will almost always be **ubuntu**. 
+
+## Getting the right key
+
+To login will also require a "key" which you will be given by whomever setup the instance. For the project we will try to keep the number of keys manageable. If you have a key then launch the Terminal application. You can search for it is not on your Dock. You should probably put it on your Dock since you will be using it frequently. Let's assume that the key is called **hertz.cer** and you have been emailed a copy of it. Download it to your home folder. Then do the following within the Terminal command window. 
+
+     $ cp ~/hertz.cer ~/.ssh
+     $ chmod 400 ~/.ssh/hertz.cer
+
+     # Next ssh into the Amazon server:
+
+     $ ssh -i ~/.ssh/hertz.cer ubuntu@ec2-34-207-90-172.compute-1.amazonaws.com
+
+     Welcome to Ubuntu 16.04.2 LTS (GNU/Linux 4.4.0-64-generic x86_64)
+
+     * Documentation:  https://help.ubuntu.com
+     * Management:     https://landscape.canonical.com
+     * Support:        https://ubuntu.com/advantage
+
+     Get cloud support with Ubuntu Advantage Cloud Guest:
+     http://www.ubuntu.com/business/services/cloud
+
+     10 packages can be updated.
+     0 updates are security updates.
+     Last login: Thu Mar  2 19:35:54 2017 from 170.140.104.22
+
+     ubuntu@ip-172-31-51-225:~$ pwd
+     $ 
+
+Okay
