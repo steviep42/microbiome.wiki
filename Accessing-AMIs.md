@@ -13,7 +13,8 @@ To login will also require a "key" which you will be given by whomever setup the
      $ cp ~/hertz.cer ~/.ssh
      $ chmod 400 ~/.ssh/hertz.cer
 
-     # Next ssh into the Amazon server. As mentioned previously this address might change over time
+     # Next ssh into the Amazon server. As mentioned previously 
+     # this address might change over time
 
      $ ssh -i ~/.ssh/hertz.cer ubuntu@ec2-34-207-90-172.compute-1.amazonaws.com
 
