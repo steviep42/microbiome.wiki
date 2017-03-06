@@ -8,7 +8,7 @@ All the Amazon machine instances used in this example are running the Linux/Ubun
 
 ## Getting the right key
 
-To login will also require a "key" which you will be given by whomever setup the instance. For the project we will try to keep the number of keys manageable. If you have a key then launch the Terminal application. You can search for it is not on your Dock. You should probably put it on your Dock since you will be using it frequently. Let's assume that the key is called **hertz.cer** and you have been emailed a copy of it. Download it to your home folder. Then do the following within the Terminal command window. 
+To login will also require a "key" which you will be given by whomever setup the instance. For the project we will try to keep the number of keys manageable. If you have a key then launch the Terminal application. You can search for the Terminal App if it is not on your Dock. You should probably put it on your Dock since you will be using it frequently. Let's assume that the key is called **hertz.cer** and you have been emailed a copy of it. Download it to your home folder. Then do the following within the Terminal command window. 
 
      $ cp ~/hertz.cer ~/.ssh
      $ chmod 400 ~/.ssh/hertz.cer
